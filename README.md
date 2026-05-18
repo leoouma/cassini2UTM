@@ -1,6 +1,6 @@
-# Cassini Tools (Shift Finder & Batch Converter)
+# Cassini Tools (Shift Finder & Coordinate Converter)
 
-**Cassini Tools** is a powerful, lightweight QGIS plugin designed for surveyors, GIS professionals, and geodetic engineers who work with legacy **Cassini-Soldner** coordinate reference systems. 
+**Cassini Tools** is a powerful, lightweight QGIS plugin designed for surveyors, GIS professionals, and geodetic engineers who work with legacy **Cassini-Soldner** coordinate reference systems in East Africa. 
 
 The plugin provides a dual-tabbed graphical interface that solves two critical problems:
 1. **Datum Shift Parameter Finder:** Derives a local, highly accurate 7-parameter Helmert/Bursa-Wolf transformation matrix using 4 localized control points.

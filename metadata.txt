@@ -1,0 +1,17 @@
+[general]
+name=Cassini Tools
+qgisMinimumVersion=3.0
+qgisMaximumVersion=3.99
+description=Calculates 7-parameter Bursa-Wolf datum shifts from control points and performs batch coordinate conversions for Cassini-Soldner projections commonly used in Kenya's legacy cadastral data.
+version=1.0
+author=Leonard Ouma
+email=leoouma@live.com
+changelog=Initial release with native QGIS CRS selection widgets, Bursa-Wolf 7-parameter parameter optimization, and tabbed batch coordinate converter.
+experimental=False
+deprecated=False
+tags=cassini,kenya,utm,datum shift,coordinate converter,bursa-wolf,surveying,helmert
+homepage=https://github.com/leoouma/cassini2UTM
+repository=https://github.com/leoouma/cassini2UTM
+tracker=https://github.com/leoouma/cassini2UTM/issues
+category=Vector
+icon=icon.svg
